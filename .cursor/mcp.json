@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "argocd-mcp": {
+      "command": "npx",
+      "args": [
+        "argocd-mcp@latest",
+        "stdio"
+      ],
+      "env": {
+        "ARGOCD_BASE_URL": "${env:ARGOCD_BASE_URL}",
+        "ARGOCD_API_TOKEN": "${env:ARGOCD_API_TOKEN}"
+      }
+    }
+  }
+}

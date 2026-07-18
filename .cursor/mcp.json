@@ -4,8 +4,7 @@
       "url": "https://api.agw.mihoyo.com/_mcp/goc-mcp/mcp"
     },
     "platgit": {
-      "command": "oh-my-mcp",
-      "args": ["connect", "https://api.agw.mihoyo.com/_mcp/platgit-mcp/mcp"]
+      "url": "https://api.agw.mihoyo.com/_mcp/platgit-mcp/mcp"
     },
     "mcp-km-prod-mihoyo": {
       "url": "https://api.agw.mihoyo.com/_mcp/mcp-km-server/km/mcp",
